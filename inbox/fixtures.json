@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1042,
+    "subject": "Charged twice for one order",
+    "customer": "Mira Chen",
+    "received": "09:42",
+    "status": "Open",
+    "priority": "High",
+    "message": "I placed order XM-381 yesterday and can see two charges for the same amount. One is marked pending. Could you check whether I need to do anything?"
+  },
+  {
+    "id": 1041,
+    "subject": "Delivery address needs updating",
+    "customer": "Jonas Beck",
+    "received": "09:18",
+    "status": "Open",
+    "priority": "Normal",
+    "message": "I missed the apartment number on order XM-379. Can I add it before the package ships?"
+  },
+  {
+    "id": 1040,
+    "subject": "Tracking link shows no updates",
+    "customer": "Ana Pop",
+    "received": "08:56",
+    "status": "In progress",
+    "priority": "Normal",
+    "message": "My order’s tracking page has said label created for three days. Is the package with the courier yet?"
+  },
+  {
+    "id": 1039,
+    "subject": "Receipt for a business order",
+    "customer": "Sam Wilson",
+    "received": "08:24",
+    "status": "Open",
+    "priority": "Low",
+    "message": "Could you send a receipt for order XM-361 so I can file an expense claim?"
+  },
+  {
+    "id": 1038,
+    "subject": "Replacement arrived safely",
+    "customer": "Leyla Kaya",
+    "received": "08:02",
+    "status": "Resolved",
+    "priority": "Low",
+    "message": "The replacement arrived this morning and works perfectly. Thanks for sorting it out."
+  }
+]

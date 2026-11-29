@@ -1,0 +1,25 @@
+{
+  "name": "support-ticket-inbox",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite inbox --host 127.0.0.1",
+    "test": "vitest run shared/workflows.test.tsx && node --test server.test.mjs",
+    "build": "tsc --noEmit && vite build inbox --base=./",
+    "build:api": "VITE_TICKET_API=http vite build inbox --outDir dist-http",
+    "start:api": "node server.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "16.3.0",
+    "@types/react": "19.2.0",
+    "@types/react-dom": "19.2.0",
+    "jsdom": "26.1.0",
+    "typescript": "5.9.3",
+    "vite": "7.2.2",
+    "vitest": "3.2.6"
+  }
+}
